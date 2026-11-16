@@ -7,6 +7,7 @@ from a game's `.flatpakref`, which adds the `cpressland` remote:
 
 ```
 flatpak install --user https://flatpak.cpressland.io/io.cpressland.ThemeParkWorld.flatpakref
+flatpak install --user https://flatpak.cpressland.io/io.cpressland.StarTrekLegacy.flatpakref
 ```
 
 Nothing is built here. Each game's own CI builds its Flatpak (x86-64 and

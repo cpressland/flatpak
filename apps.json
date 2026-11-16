@@ -4,5 +4,11 @@
     "name": "Theme Park World",
     "summary": "Build and run your own theme park.",
     "repo": "cpressland/tpw-recomp"
+  },
+  {
+    "id": "io.cpressland.StarTrekLegacy",
+    "name": "Star Trek: Legacy",
+    "summary": "Command Starfleet's ships across five eras.",
+    "repo": "cpressland/stl-recomp"
   }
 ]
