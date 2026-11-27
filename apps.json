@@ -10,5 +10,11 @@
     "name": "Star Trek: Legacy",
     "summary": "Command Starfleet's ships across five eras.",
     "repo": "cpressland/stl-recomp"
+  },
+  {
+    "id": "io.cpressland.JurassicParkOperationGenesis",
+    "name": "Jurassic Park: Operation Genesis",
+    "summary": "Build and run your own Jurassic Park.",
+    "repo": "cpressland/jpog-recomp"
   }
 ]
